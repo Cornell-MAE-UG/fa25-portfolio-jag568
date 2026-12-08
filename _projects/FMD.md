@@ -2,8 +2,7 @@
 layout: project
 title: FMD
 description: Disection of a Weed Whacker
-technologies: 
-image: "/assets/images/Client_Report.png"
+image: "/assets/FMD Dissection.pdf"
 ---
 
 
