@@ -5,8 +5,9 @@ description: Disection of a Weed Whacker
 technologies: 
 image: "/assets/images/Client_Report.png"
 ---
----
-Dissection Performed By Joseph Gavacs, Junayed Ridwan, Teddy Rauchway, Chris Weng, Liam Alcalay
+
+Dissection performed by Joseph Gavacs, Junayed Ridwan, Teddy Rauchway, Chris Weng, Liam Alcalay
+
 ---
 
 
