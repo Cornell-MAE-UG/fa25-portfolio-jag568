@@ -16,5 +16,4 @@ image: "/assets/images/Client_Report.png"
 
 #### [Teardown Video](youtube.com)
 
-#### [Dissection PDF](FMD Dissection.pdf)
 ---
