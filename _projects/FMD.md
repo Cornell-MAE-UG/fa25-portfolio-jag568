@@ -6,7 +6,7 @@ technologies:
 image: "/assets/images/Client_Report.png"
 ---
 ---
-## Dissection Performed By Joseph Gavacs, Junayed Ridwan, Teddy Rauchway, Chris Weng, Liam Alcalay
+Dissection Performed By Joseph Gavacs, Junayed Ridwan, Teddy Rauchway, Chris Weng, Liam Alcalay
 ---
 
 
