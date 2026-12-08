@@ -10,4 +10,10 @@ image: "/assets/images/Client_Report.png"
 ---
 
 
-#### We will be taking apart a weed whacker
+#### This project involved the disassembly and fluid-mechanical analysis of a STIHL FS 90 R gas-powered trimmer. The analysis examined the engine's four-stroke combustion cycle, air-fuel intake system, carburetor operation, lubrication, and cooling. Using fluid mechanics principles, governing equations, and dimensionless analysis, we evaluated flow behavior, engine performance, and design tradeoffs affecting efficiency and power output.
+
+#### [Disectioin Video](youtube.com)
+
+#### [Disectioin Video](youtube.com)
+
+---
