@@ -6,10 +6,12 @@ technologies: [SolidWorks, Machining]
 image: "/assets/images/lifting-device-design.png"
 ---
 
+
 *By Joseph Gavacs*
 
 
 ---
+
 
 [View PDF]({{ "/assets/images/Engine-Analysis.pdf" | relative_url }})
 

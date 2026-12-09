@@ -5,8 +5,10 @@ description:
 technologies: 
 image: "/assets/images/Client_Report.png"
 ---
----
+
+
 *Joseph Gavacs*
+
 
 ---
 
