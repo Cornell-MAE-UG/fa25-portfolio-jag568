@@ -6,6 +6,8 @@ image: "/assets/FMD Dissection.pdf"
 ---
 
 
+
+
 *Dissection performed by Joseph Gavacs, Junayed Ridwan, Teddy Rauchway, Chris Weng, Liam Alcalay*
 
 ---

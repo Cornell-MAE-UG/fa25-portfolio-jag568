@@ -10,6 +10,8 @@ image: "/assets/images/Client_Report.png"
 *Joseph Gavacs*
 
 
+
+
 ---
 
 #### [view PDF]({{ "/assets/images/final-gw.pdf" | relative_url }})
