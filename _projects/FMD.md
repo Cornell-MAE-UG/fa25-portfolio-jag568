@@ -17,7 +17,7 @@ This project involved the disassembly and fluid-mechanical analysis of a STIHL F
 
 ---
 
-#### [Fluid Mechanical Dissection Video](https://youtu.be/K38nA2qXC3g?is=ASsGuV5MyRJnyvpm)
+#### [Fluid Mechanical Dissection Video](https://www.youtube.com/watch?v=PFr1J-TLaeA)
 
 #### [Teardown Video](https://youtu.be/K38nA2qXC3g?is=u33BY6QSKfY1mf_M)
 
