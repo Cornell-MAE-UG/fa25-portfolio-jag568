@@ -6,8 +6,7 @@ technologies:
 image: "/assets/images/Client_Report.png"
 ---
 ---
-#### FMD
+#### - [view PDF]({{ "/assets/images/final-gw.pdf" | relative_url }}))
 ---
 
 
-#### We will be taking apart a weed whacker
