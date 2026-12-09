@@ -8,8 +8,7 @@ image: "/assets/images/Client_Report.png"
 
 
 *Joseph Gavacs*
-
-
+*Fall 2026*
 
 
 ---
