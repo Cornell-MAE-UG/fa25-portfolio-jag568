@@ -5,7 +5,11 @@ description: Analysis of the components, properties, and efficieny of an interna
 technologies: [SolidWorks, Machining]
 image: "/assets/images/lifting-device-design.png"
 ---
-**By Joseph Gavacs**
+
+*By Joseph Gavacs*
+
+
+---
 
 [View PDF]({{ "/assets/images/Engine-Analysis.pdf" | relative_url }})
 

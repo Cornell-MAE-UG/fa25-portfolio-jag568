@@ -5,8 +5,10 @@ description:
 technologies: 
 image:
 ---
----
+
+
 *Cornell University, MAE 3270, Fall 2026*
+
 ---
 
 #### [view PDF]({{ "/assets/images/torque-wrench.pdf" | relative_url }})
